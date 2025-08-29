@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Visual Studio Code
+.vscode/
+
+# EF Migrations
+Migrations/
+
+# Local DB
+*.mdf
+*.ldf
+
+# npm
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
